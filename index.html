@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marea Bistro | Menu Landing Page</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Marea Bistro home">
+        <span class="brand-mark">MB</span>
+        <span>Marea Bistro</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <button class="cart-pill" type="button" data-scroll-order>
+        Cart
+        <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Restaurant introduction">
+        <div class="hero-content">
+          <p class="eyebrow">Caribbean food, fast ordering</p>
+          <h1>Marea Bistro</h1>
+          <p class="hero-copy">
+            Coastal plates, cold drinks, and quick bites made for sunny days in
+            Barranquilla. Pick your favorites and send your order in seconds.
+          </p>
+          <a class="primary-link" href="#menu">Explore menu</a>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Chef picks</p>
+          <h2>Today's menu</h2>
+        </div>
+
+        <div class="menu-toolbar" aria-label="Menu filters">
+          <button class="filter-button active" type="button" data-filter="all">
+            All
+          </button>
+          <button class="filter-button" type="button" data-filter="mains">
+            Mains
+          </button>
+          <button class="filter-button" type="button" data-filter="drinks">
+            Drinks
+          </button>
+          <button class="filter-button" type="button" data-filter="desserts">
+            Desserts
+          </button>
+        </div>
+
+        <div class="menu-layout">
+          <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+          <aside class="order-panel" id="order" aria-label="Current order">
+            <div class="order-heading">
+              <div>
+                <p class="eyebrow">Quick order</p>
+                <h2>Your cart</h2>
+              </div>
+              <button class="ghost-button" type="button" id="clearCart">
+                Clear
+              </button>
+            </div>
+
+            <div class="order-items" id="orderItems"></div>
+
+            <div class="order-total">
+              <span>Total</span>
+              <strong id="orderTotal">$0.00</strong>
+            </div>
+
+            <a class="whatsapp-link disabled" id="whatsappLink" href="#" target="_blank" rel="noreferrer">
+              Send order
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="visit-section" id="visit">
+        <div>
+          <p class="eyebrow">Barranquilla inspired</p>
+          <h2>Find us near the bay</h2>
+        </div>
+        <p>
+          Open every day for lunch, dinner, and late cravings. Bring your
+          people, grab something cold, and stay for the coastal comfort food.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
